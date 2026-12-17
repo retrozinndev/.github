@@ -1,0 +1,543 @@
+{
+ "key": "12a9a7bf",
+ "stars": 334,
+ "contributions": 652,
+ "repos": 27,
+ "followers": 25,
+ "languages": [
+  [
+   "TypeScript",
+   810044
+  ],
+  [
+   "Lua",
+   38525
+  ],
+  [
+   "Astro",
+   29036
+  ],
+  [
+   "CSS",
+   28704
+  ],
+  [
+   "Java",
+   15387
+  ],
+  [
+   "Nix",
+   12941
+  ],
+  [
+   "SCSS",
+   6134
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 17,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 10
+ },
+ "pins": [
+  {
+   "name": "colorshell",
+   "url": "https://github.com/retrozinndev/colorshell",
+   "text": "A super \"coolorful\" shell for Hyprland!",
+   "fork": false,
+   "stars": 309,
+   "language": "TypeScript",
+   "topics": [
+    "hyprland",
+    "astal",
+    "aylurs-gtk-shell",
+    "desktop-shell",
+    "ags-v3",
+    "hyprland-shell",
+    "gtk4",
+    "gtk4-layer-shell",
+    "hyprlock-theme",
+    "rice"
+   ]
+  },
+  {
+   "name": "vibe",
+   "url": "https://github.com/retrozinndev/vibe",
+   "text": "In-development, extension-based Music Player made with Adwaita",
+   "fork": false,
+   "stars": 4,
+   "language": "TypeScript",
+   "topics": [
+    "adwaita",
+    "gjs",
+    "gnomejs",
+    "gtk4",
+    "music-player",
+    "gtk",
+    "linux",
+    "plugin-based"
+   ]
+  },
+  {
+   "name": ".config",
+   "url": "https://github.com/retrozinndev/.config",
+   "text": "My personal dotfiles! (colorshell, hypr, nvim, +more!)",
+   "fork": false,
+   "stars": 13,
+   "language": "Lua",
+   "topics": [
+    "dotfiles",
+    "dotfiles-linux",
+    "fastfetch-config",
+    "hyprland",
+    "hyprland-dotfiles",
+    "colorshell",
+    "kitty-config",
+    "neovim",
+    "neovim-config",
+    "colorshell-config"
+   ]
+  },
+  {
+   "name": "UpDateNTime",
+   "url": "https://github.com/retrozinndev/UpDateNTime",
+   "text": "An application that automatically syncs your computer date and time with the internet!",
+   "fork": false,
+   "stars": 1,
+   "language": "Visual Basic .NET",
+   "topics": [
+    "dotnet",
+    "dotnet6",
+    "mit-license",
+    "open-source",
+    "utility",
+    "visual-basic",
+    "visual-studio",
+    "date-and-time"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "colorshell",
+   "url": "https://github.com/retrozinndev/colorshell",
+   "text": "A super \"coolorful\" shell for Hyprland!",
+   "fork": false,
+   "stars": 309,
+   "language": "TypeScript",
+   "topics": [
+    "hyprland",
+    "astal",
+    "aylurs-gtk-shell",
+    "desktop-shell",
+    "ags-v3",
+    "hyprland-shell",
+    "gtk4",
+    "gtk4-layer-shell",
+    "hyprlock-theme",
+    "rice"
+   ]
+  },
+  {
+   "name": ".config",
+   "url": "https://github.com/retrozinndev/.config",
+   "text": "My personal dotfiles! (colorshell, hypr, nvim, +more!)",
+   "fork": false,
+   "stars": 13,
+   "language": "Lua",
+   "topics": [
+    "dotfiles",
+    "dotfiles-linux",
+    "fastfetch-config",
+    "hyprland",
+    "hyprland-dotfiles",
+    "colorshell",
+    "kitty-config",
+    "neovim",
+    "neovim-config",
+    "colorshell-config"
+   ]
+  },
+  {
+   "name": "vibe",
+   "url": "https://github.com/retrozinndev/vibe",
+   "text": "In-development, extension-based Music Player made with Adwaita",
+   "fork": false,
+   "stars": 4,
+   "language": "TypeScript",
+   "topics": [
+    "adwaita",
+    "gjs",
+    "gnomejs",
+    "gtk4",
+    "music-player",
+    "gtk",
+    "linux",
+    "plugin-based"
+   ]
+  },
+  {
+   "name": "tlauncher-copr",
+   "url": "https://github.com/retrozinndev/tlauncher-copr",
+   "text": "A 3rd-party TLauncher repo for Fedora Copr.",
+   "fork": false,
+   "stars": 3,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "colorshell-rs",
+   "url": "https://github.com/retrozinndev/colorshell-rs",
+   "text": "Rust version of the most \"coolorful\" shell for Hyprland! (No AI!)",
+   "fork": false,
+   "stars": 1,
+   "language": "Just",
+   "topics": [
+    "colorshell",
+    "gtk4",
+    "gtk4-layer-shell",
+    "hyprland",
+    "wayland-shell",
+    "rust",
+    "rust-gtk"
+   ]
+  },
+  {
+   "name": "astal",
+   "url": "https://github.com/retrozinndev/astal",
+   "text": "Building blocks for creating custom desktop shells",
+   "fork": true,
+   "stars": 1,
+   "language": "Vala",
+   "topics": []
+  },
+  {
+   "name": "nvim.lua",
+   "url": "https://github.com/retrozinndev/nvim.lua",
+   "text": "Moved to retrozinndev/.config. My neovim configuration!",
+   "fork": false,
+   "stars": 1,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "retrozinn.dev",
+   "url": "https://github.com/retrozinndev/retrozinn.dev",
+   "text": "My personal website! Made with Astro, powered by Cloudflare.",
+   "fork": false,
+   "stars": 1,
+   "language": "Astro",
+   "topics": [
+    "astro-website",
+    "astro",
+    "cloudflare",
+    "cloudflare-pages",
+    "cloudflare-workers",
+    "personal-website"
+   ]
+  },
+  {
+   "name": "anime-games-launcher",
+   "url": "https://github.com/retrozinndev/anime-games-launcher",
+   "text": "Universal games launcher powered by luau scripts with in-house APIs",
+   "fork": true,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": ".github",
+   "url": "https://github.com/retrozinndev/.github",
+   "text": "My profile's readme",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "UpDateNTime",
+   "url": "https://github.com/retrozinndev/UpDateNTime",
+   "text": "An application that automatically syncs your computer date and time with the internet!",
+   "fork": false,
+   "stars": 1,
+   "language": "Visual Basic .NET",
+   "topics": [
+    "dotnet",
+    "dotnet6",
+    "mit-license",
+    "open-source",
+    "utility",
+    "visual-basic",
+    "visual-studio",
+    "date-and-time"
+   ]
+  },
+  {
+   "name": "walltey",
+   "url": "https://github.com/retrozinndev/walltey",
+   "text": "Fork of WallFlow: A Wallpaper app for Android using Jetpack Compose",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "vibe-plugin-local",
+   "url": "https://github.com/retrozinndev/vibe-plugin-local",
+   "text": "Play locally-sourced music in the Vibe Music Player (built-in)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "PixelPlayer",
+   "url": "https://github.com/retrozinndev/PixelPlayer",
+   "text": "Privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your devices.",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "gjsrpc",
+   "url": "https://github.com/retrozinndev/gjsrpc",
+   "text": "A simple RPC client for Discord. Ported to GnomeJS and GLib",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ags-copr",
+   "url": "https://github.com/retrozinndev/ags-copr",
+   "text": "Aylur's GTK Shell package for Fedora COPR. (I gave up on copr)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "frog",
+   "url": "https://github.com/retrozinndev/frog",
+   "text": "Sleek file manager (fork)",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "arduino-noise-led",
+   "url": "https://github.com/retrozinndev/arduino-noise-led",
+   "text": "A very little project I did for my school's science fair. It powers a led if loud noises are detected around",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "arduino-nvim",
+   "url": "https://github.com/retrozinndev/arduino-nvim",
+   "text": "Fork of the yuukiflow/Arduino-Nvim Neovim plugin, but with plugin manager support",
+   "fork": true,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "gnim-utils",
+   "url": "https://github.com/retrozinndev/gnim-utils",
+   "text": "util functions to develop using gnim",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "vibe-plugin",
+   "url": "https://github.com/retrozinndev/vibe-plugin",
+   "text": "A plugin template for the Vibe Music Player",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "libvibe",
+   "url": "https://github.com/retrozinndev/libvibe",
+   "text": "[In Development] Library for the Vibe Music Player and its plugins",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "library",
+    "music-player",
+    "plugins",
+    "vibe-music-player"
+   ]
+  },
+  {
+   "name": "an-anime-team-copr",
+   "url": "https://github.com/retrozinndev/an-anime-team-copr",
+   "text": "An Anime Team apps repo for Fedora Copr",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "wavey-launcher",
+   "url": "https://github.com/retrozinndev/wavey-launcher",
+   "text": "Wavey Launcher para linux com patching automático sem telemetria!",
+   "fork": true,
+   "stars": 0,
+   "language": "Fluent",
+   "topics": []
+  },
+  {
+   "name": "waybar",
+   "url": "https://github.com/retrozinndev/waybar",
+   "text": "ℹ️ Moved to retrozinndev/Hyprland-Dots. My personal Waybar configuration and style inspired in the Catppuccin Mocha colors!",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "JSONutils",
+   "url": "https://github.com/retrozinndev/JSONutils",
+   "text": "[Needs rewrite] A JSON library for Java, focused at being easy to use",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": [
+    "java-8",
+    "java-library",
+    "json",
+    "json-parser-library"
+   ]
+  },
+  {
+   "name": "TheTraveler",
+   "url": "https://github.com/retrozinndev/TheTraveler",
+   "text": "The Traveler on GitHub! Has been moved to notestudios/TheTraveler",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": [
+    "discord-rpc",
+    "game",
+    "gamejolt-api",
+    "gradle",
+    "java",
+    "java-game",
+    "graphics2d",
+    "java-graphics"
+   ]
+  }
+ ]
+}
