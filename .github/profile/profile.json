@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "login": "retrozinndev",
+  "seed": "#0F121B",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "buttons",
+    "socials",
+    "about",
+    "stack",
+    "stats",
+    "wave",
+    "projects",
+    "streak"
+  ],
+  "hidden": [
+    "streak",
+    "projects",
+    "socials",
+    "stats",
+    "wave"
+  ],
+  "hero": {
+    "greeting": "helloo!! i'm",
+    "name": "retrozinn",
+    "subtitle": "i build some stuff and often do translations",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Rio de Janeiro, Brazil"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Rust"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "favorite",
+        "label": "Open-source lover"
+      },
+      {
+        "icon": "code",
+        "label": "Back-end development"
+      },
+      {
+        "icon": "music_note",
+        "label": "Vocaloid"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:gtk",
+            "label": "GTK"
+          },
+          {
+            "icon": "brand:astro",
+            "label": "Astro"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:sass",
+            "label": "Sass"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "colorshell",
+      "vibe"
+    ],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/568589231954591749"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/retrozinndev"
+      },
+      {
+        "icon": "brand:matrix",
+        "url": "https://matrix.to/#/@retrozinndev:matrix.org"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://retrozinn.dev",
+        "style": "filled"
+      },
+      {
+        "icon": "brand:x",
+        "label": "X",
+        "url": "https://x.com/retrozinndev",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:matrix",
+        "label": "Matrix",
+        "url": "https://matrix.to/#/@retrozinndev:matrix.org",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:discord",
+        "label": "Discord",
+        "url": "https://discord.com/users/568589231954591749",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
