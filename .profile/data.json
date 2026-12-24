@@ -1,5 +1,5 @@
 {
- "key": "e7a59aa5",
+ "key": "b9368c86",
  "stars": 333,
  "contributions": 627,
  "repos": 27,
@@ -149,7 +149,7 @@
    "url": "https://github.com/retrozinndev/colorshell",
    "text": "A super \"coolorful\" shell for Hyprland!",
    "fork": false,
-   "stars": 308,
+   "stars": 307,
    "language": "TypeScript",
    "topics": [
     "hyprland",
@@ -227,7 +227,7 @@
    "url": "https://github.com/retrozinndev/colorshell",
    "text": "A super \"coolorful\" shell for Hyprland!",
    "fork": false,
-   "stars": 308,
+   "stars": 307,
    "language": "TypeScript",
    "topics": [
     "hyprland",
@@ -294,7 +294,7 @@
    "url": "https://github.com/retrozinndev/colorshell-rs",
    "text": "Rust version of the most \"coolorful\" shell for Hyprland! (No AI!)",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Just",
    "topics": [
     "colorshell",
