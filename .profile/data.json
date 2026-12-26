@@ -1,7 +1,7 @@
 {
- "key": "8a9665b8",
+ "key": "37b786b2",
  "stars": 333,
- "contributions": 640,
+ "contributions": 642,
  "repos": 27,
  "followers": 25,
  "languages": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 8,
     "day": 26,
     "today": true
    }
@@ -303,7 +303,7 @@
    "text": "Rust version of the most \"coolorful\" shell for Hyprland! (No AI!)",
    "fork": false,
    "stars": 2,
-   "language": "Just",
+   "language": "Rust",
    "topics": [
     "colorshell",
     "gtk4",
