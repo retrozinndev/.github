@@ -23,7 +23,6 @@ jobs:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
       - name: Update profile/README.md
         run: |
-          cp -f README.md profile/README.md
-          git add -A profile
+          git mv -f ./README.md ./profile/README.md
       - name: Commit
-        run: git commit -m "Sync \`profile/\` with readme"
+        run: git commit -m "Sync profile with readme"
