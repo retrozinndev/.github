@@ -26,4 +26,4 @@ jobs:
           cp -f README.md profile/README.md
           git add -A profile
       - name: Commit
-        run: git commit -m "Sync \\`profile/\\` with readme"
+        run: git commit -m "Sync \`profile/\` with readme"
