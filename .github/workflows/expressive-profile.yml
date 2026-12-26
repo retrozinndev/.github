@@ -21,3 +21,9 @@ jobs:
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Update profile/README.md
+        run: |
+          cp -f README.md profile/README.md
+          git add -A profile
+      - name: Commit
+        run: git commit -m "Sync `profile/` with readme"
